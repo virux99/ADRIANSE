@@ -1,0 +1,220 @@
+/* ============================================================
+   FOOTER — Adrianse Group
+   ============================================================ */
+
+#site-footer {
+    background: #E4E4E4;
+    color: rgba(0, 0, 0, 0.6);
+    font-family: 'Raleway', sans-serif;
+}
+
+/* ── Top section ─────────────────────────────────────────── */
+
+.footer-top {
+    padding: 48px 0 32px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 40px 48px;
+    align-items: start;
+}
+
+/* ── Brand column ────────────────────────────────────────── */
+
+.footer-brand {
+    padding-right: 16px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    text-decoration: none;
+    margin-bottom: 18px;
+}
+
+.footer-logo img {
+    width: 44px;
+    height: auto;
+    opacity: 0.9;
+}
+
+.footer-logo span {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #111111;
+    line-height: 1;
+}
+
+.footer-desc {
+    font-size: 14px;
+    line-height: 1.85;
+    color: rgba(0, 0, 0, 0.5);
+    margin-bottom: 24px;
+    max-width: 280px;
+}
+
+/* Social icons */
+.footer-social {
+    display: flex;
+    gap: 8px;
+}
+
+.footer-social a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    color: rgba(0, 0, 0, 0.5);
+    font-size: 14px;
+    text-decoration: none;
+    transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.footer-social a:hover {
+    background: rgb(152, 27, 29);
+    border-color: rgb(152, 27, 29);
+    color: #ffffff;
+}
+
+/* ── Office columns ──────────────────────────────────────── */
+
+.footer-heading {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.8px;
+    text-transform: uppercase;
+    color: #111111;
+    margin: 0 0 18px;
+    padding-bottom: 12px;
+    border-bottom: 1.5px solid rgb(152, 27, 29);
+    width: fit-content;
+}
+
+.footer-contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.footer-contact-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13.5px;
+    line-height: 1.65;
+}
+
+.footer-contact-list i {
+    color: rgb(152, 27, 29);
+    font-size: 14px;
+    margin-top: 3px;
+    flex-shrink: 0;
+    width: 15px;
+    text-align: center;
+}
+
+.footer-contact-list span {
+    color: rgba(0, 0, 0, 0.55);
+}
+
+.footer-contact-list a {
+    color: rgba(0, 0, 0, 0.55);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-contact-list a:hover {
+    color: rgb(152, 27, 29);
+}
+
+/* ── Bottom bar ──────────────────────────────────────────── */
+
+.footer-bottom {
+    padding: 14px 0;
+}
+
+.footer-bottom .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-bottom p {
+    margin: 0;
+    /* font-size: 12px;
+    letter-spacing: 1.2px; */
+    color: rgba(0, 0, 0, 0.35);
+    text-transform: uppercase;
+    text-align: center;
+}
+
+
+/* ── Tablet (≤ 991px) ────────────────────────────────────── */
+
+@media (max-width: 991px) {
+    .footer-top {
+        padding: 36px 0 28px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 36px 32px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        padding-right: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0;
+        flex-direction: column;
+    }
+
+    .footer-desc {
+        max-width: 480px;
+    }
+}
+
+/* ── Mobile (≤ 575px) ────────────────────────────────────── */
+
+@media (max-width: 575px) {
+    .footer-top {
+        padding: 30px 0 22px;
+    }
+
+    #site-footer .container {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-desc {
+        max-width: 100%;
+    }
+
+    .footer-bottom .container {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}

@@ -1,0 +1,268 @@
+/* ============================================================
+   NAVBAR — Adrianse Group
+   ============================================================ */
+
+#mainNav {
+    background: rgba(255, 255, 255, 0.97) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+    padding: 0 !important;
+    height: auto !important;
+    min-height: 50px !important;
+    font-size: inherit !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    transition: box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+#mainNav.nav-scrolled {
+    box-shadow: 0 2px 28px rgba(0, 0, 0, 0.08);
+    border-bottom-color: transparent;
+}
+
+/* ── Container ─────────────────────────────────────────────── */
+
+#mainNav .container {
+    height: 50px;
+    display: flex !important;
+    align-items: center !important;
+    flex-wrap: nowrap !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+    max-width: 1280px;
+}
+
+/* ── Brand ─────────────────────────────────────────────────── */
+
+#mainNav .navbar-brand {
+    display: flex !important;
+    align-items: center !important;
+    gap: 11px;
+    padding: 0 !important;
+    margin: 0 !important;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+#mainNav .navbar-brand img {
+    width: 36px !important;
+    height: auto !important;
+    max-width: none !important;
+    margin: 0 !important;
+    display: block;
+    opacity: 0.85;
+    transition: opacity 0.2s ease;
+}
+
+#mainNav .navbar-brand:hover img {
+    opacity: 1;
+}
+
+.brand-name {
+    font-family: 'Raleway', 'Cabin', sans-serif;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #111111;
+    text-transform: uppercase;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+/* ── Collapse wrapper ──────────────────────────────────────── */
+
+#navbarResponsive {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+    width: auto !important;
+}
+
+/* ── Nav list ─────────────────────────────────────────────── */
+
+#mainNav .navbar-nav {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    margin-right: 0 !important;
+    margin-left: auto !important;
+    padding: 0;
+    list-style: none;
+}
+
+#mainNav .nav-item {
+    position: relative;
+    padding: 0 !important;
+    list-style: none;
+}
+
+/* ── Nav links ─────────────────────────────────────────────── */
+
+#mainNav .nav-link {
+    font-family: 'Raleway', 'Cabin', sans-serif;
+    font-size: 10.5px !important;
+    font-weight: 600;
+    letter-spacing: 2.4px;
+    text-transform: uppercase;
+    color: #1c1c1c !important;
+    padding: 6px 16px !important;
+    width: auto !important;
+    height: auto !important;
+    position: relative;
+    display: block;
+    transition: color 0.22s ease;
+    white-space: nowrap;
+}
+
+/* Underline animation */
+#mainNav .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 1px;
+    left: 16px;
+    right: 16px;
+    height: 1.5px;
+    background: rgb(152, 27, 29);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 1px;
+}
+
+#mainNav .nav-link:hover {
+    color: rgb(152, 27, 29) !important;
+    text-decoration: none;
+}
+
+#mainNav .nav-link:hover::after,
+#mainNav .nav-link.active::after {
+    transform: scaleX(1);
+}
+
+#mainNav .nav-link.active {
+    color: rgb(152, 27, 29) !important;
+}
+
+/* ── Hamburger button ──────────────────────────────────────── */
+
+#mainNav .navbar-toggler {
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 6px !important;
+    margin-left: auto;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 38px;
+    height: 38px;
+    border-radius: 4px;
+    transition: background 0.2s ease;
+}
+
+#mainNav .navbar-toggler:hover {
+    background: rgba(0, 0, 0, 0.05) !important;
+}
+
+#mainNav .navbar-toggler:focus {
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+#mainNav .toggler-bar {
+    display: block;
+    width: 22px;
+    height: 1.5px;
+    background: #1c1c1c;
+    border-radius: 1px;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+                opacity 0.3s ease;
+    transform-origin: center;
+}
+
+/* Hamburger → X when open */
+#mainNav .navbar-toggler[aria-expanded="true"] .toggler-bar:nth-child(1) {
+    transform: translateY(6.5px) rotate(45deg);
+}
+
+#mainNav .navbar-toggler[aria-expanded="true"] .toggler-bar:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+}
+
+#mainNav .navbar-toggler[aria-expanded="true"] .toggler-bar:nth-child(3) {
+    transform: translateY(-6.5px) rotate(-45deg);
+}
+
+/* ── Mobile dropdown ───────────────────────────────────────── */
+
+@media (max-width: 767px) {
+    #mainNav .container {
+        height: 50px;
+        flex-wrap: wrap !important;
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    #navbarResponsive {
+        width: 100% !important;
+        order: 3;
+    }
+
+    #navbarResponsive.show,
+    #navbarResponsive.collapsing {
+        background: rgba(255, 255, 255, 0.99);
+        border-top: 1px solid rgba(0, 0, 0, 0.06);
+        padding: 6px 0 14px;
+    }
+
+    #mainNav .navbar-nav {
+        align-items: flex-start !important;
+        flex-direction: column;
+        gap: 2px !important;
+        padding: 0 8px;
+    }
+
+    #mainNav .nav-item {
+        width: 100%;
+    }
+
+    #mainNav .nav-link {
+        padding: 10px 12px !important;
+        width: 100% !important;
+        display: block;
+        border-radius: 4px;
+    }
+
+    #mainNav .nav-link::after {
+        display: none !important;
+    }
+
+    #mainNav .nav-link:hover {
+        background: rgba(152, 27, 29, 0.06) !important;
+    }
+
+    #mainNav .nav-link.active {
+        background: rgba(152, 27, 29, 0.08) !important;
+    }
+}
+
+/* ── Desktop ───────────────────────────────────────────────── */
+
+@media (min-width: 768px) {
+    #navbarResponsive {
+        width: auto !important;
+        display: flex !important;
+    }
+
+    #mainNav .navbar-toggler {
+        display: none !important;
+    }
+}
